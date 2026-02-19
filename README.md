@@ -6,7 +6,7 @@
 
 > Aprende a construir agentes de IA con Google Agent Development Kit (ADK) paso a paso.
 
-**🔗 [Ver Codelab →](https://therobotacademy.github.io/codelab-intro-adk/)**
+**🔗 [Ver Codelab →](https://therobotacademy.github.io/codelab-intro-adk/adk-intro.html)**
 
 ---
 
@@ -41,7 +41,7 @@ Este codelab interactivo te guiará a través de:
 
 Simplemente abre el codelab en tu navegador:
 
-**👉 [https://therobotacademy.github.io/codelab-intro-adk/](https://therobotacademy.github.io/codelab-intro-adk/)**
+**👉 [ADK Intro Codelab](https://therobotacademy.github.io/codelab-intro-adk/adk-intro.html)**
 
 No se requiere instalación. El codelab incluye:
 
@@ -105,5 +105,3 @@ Si este codelab te ayudó a aprender sobre Google ADK, considera:
 * ⭐ Dar una estrella a este repositorio
 * 🔗 Compartirlo con tu equipo
 * 📝 Dejar feedback en los [Issues](https://github.com/therobotacademy/codelab-intro-adk/issues)
-
-
