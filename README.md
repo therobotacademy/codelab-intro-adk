@@ -1,12 +1,12 @@
 # 🤖 Introducción a Google ADK con Python
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-181717?logo=github)](https://therobotacademy.github.io/adk-codelab/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-181717?logo=github)](https://therobotacademy.github.io/codelab-intro-adk/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://claude.ai/chat/LICENSE)
 [![Made with Google Codelabs](https://img.shields.io/badge/Made%20with-Google%20Codelabs-4285F4?logo=google)](https://codelabs.developers.google.com/)
 
 > Aprende a construir agentes de IA con Google Agent Development Kit (ADK) paso a paso.
 
-**🔗 [Ver Codelab →](https://therobotacademy.github.io/adk-codelab/)**
+**🔗 [Ver Codelab →](https://therobotacademy.github.io/codelab-intro-adk/)**
 
 ---
 
@@ -41,7 +41,7 @@ Este codelab interactivo te guiará a través de:
 
 Simplemente abre el codelab en tu navegador:
 
-**👉 [https://therobotacademy.github.io/adk-codelab/](https://therobotacademy.github.io/adk-codelab/)**
+**👉 [https://therobotacademy.github.io/codelab-intro-adk/](https://therobotacademy.github.io/codelab-intro-adk/)**
 
 No se requiere instalación. El codelab incluye:
 
@@ -104,6 +104,6 @@ Si este codelab te ayudó a aprender sobre Google ADK, considera:
 
 * ⭐ Dar una estrella a este repositorio
 * 🔗 Compartirlo con tu equipo
-* 📝 Dejar feedback en los [Issues](https://github.com/therobotacademy/adk-codelab/issues)
+* 📝 Dejar feedback en los [Issues](https://github.com/therobotacademy/codelab-intro-adk/issues)
 
 
